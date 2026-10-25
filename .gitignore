@@ -1,0 +1,15 @@
+# Terraform working files and state never belong in git (state can contain secrets).
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+backend.hcl
+*.auto.tfvars
+
+# Reusable modules do not pin providers; root configurations (environments/*) commit their lock file.
+modules/**/.terraform.lock.hcl
