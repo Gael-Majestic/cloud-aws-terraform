@@ -1,0 +1,7 @@
+# Copy to backend.hcl (git-ignored) and fill in your own bucket.
+# The bucket should have versioning, default encryption and Block Public Access enabled.
+bucket       = "my-terraform-state-bucket"
+key          = "cloud-aws-terraform/dev/terraform.tfstate"
+region       = "af-south-1"
+encrypt      = true
+use_lockfile = true
